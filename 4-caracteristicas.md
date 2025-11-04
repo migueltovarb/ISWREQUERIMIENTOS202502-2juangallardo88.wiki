@@ -1,6 +1,6 @@
 ## 4.1 
 | HISTORIA DE USUARIO | DESCRIPCIÓN          |
 |---------------------|----------------------|
-| [HU001](https://github.com/TUUSUARIO/TUPROYECTO/issues/1) | Registro de ingreso  |
+| [HU001][(https://github.com/TUUSUARIO/TUPROYECTO/issues/1)](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/1) | Registro de ingreso  |
 | [HU002](https://github.com/TUUSUARIO/TUPROYECTO/issues/2) | Registro de gastos   |
 | [HU004](https://github.com/TUUSUARIO/TUPROYECTO/issues/3) | Categorías personalizadas |
