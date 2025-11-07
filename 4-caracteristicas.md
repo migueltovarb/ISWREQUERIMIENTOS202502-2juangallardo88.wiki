@@ -5,7 +5,7 @@
 | [HU002](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/4) | Asociación Automática a Perfil   |
 | [HU003](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/5) | Captura de Datos Esenciales |
 | [HU004](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/6) | Adjuntar Evidencia |
-| [HU005]()||
+| [HU005](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/7) | Clasificación por Prioridad |
 | [HU006]()||
 | [HU007]()||
 | [HU008]()||
