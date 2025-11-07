@@ -19,7 +19,7 @@
 | [HU013](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/15) | Filtros en Panel Administrativo |
 | [HU014](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/16) | Cambio de Estado de Reclamos |
 | [HU015](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/17) | Registro de Historial de Cambios |
-| [HU016]() ||
+| [HU016](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/18) | Generación de Reportes |
 | [HU017]() ||
 | [HU018]() ||
 | [HU019]() ||
