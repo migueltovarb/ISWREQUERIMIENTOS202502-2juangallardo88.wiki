@@ -22,6 +22,6 @@
 | [HU016](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/18) | Generación de Reportes |
 | [HU017](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/19) | Exportación de Reportes |
 | [HU018](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/20) | Asignación de Reclamos a Empleados |
-| [HU019]() ||
+| [HU019](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/21) | Gestión Editar/Eliminar de Reclamos Administración |
 | [HU020]() ||
 | [HU021]() ||
