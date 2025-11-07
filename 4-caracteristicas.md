@@ -31,3 +31,4 @@
 | [HU022](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/24) | Notificación Dentro de la Aplicación |
 | [HU023](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/25) | Notificación SMS para Urgentes |
 | [HU024](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/26) | Sección de Ayuda/Preguntas Frecuentes |
+| [HU025]() ||
