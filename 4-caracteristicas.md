@@ -20,7 +20,7 @@
 | [HU014](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/16) | Cambio de Estado de Reclamos |
 | [HU015](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/17) | Registro de Historial de Cambios |
 | [HU016](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/18) | Generación de Reportes |
-| [HU017]() ||
+| [HU017](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/19) | Exportación de Reportes |
 | [HU018]() ||
 | [HU019]() ||
 | [HU020]() ||
