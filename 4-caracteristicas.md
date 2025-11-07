@@ -4,4 +4,11 @@
 | [HU001](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/3) | Registro anónimo de reclamos  |
 | [HU002](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/4) | Asociación Automática a Perfil   |
 | [HU003](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/5) | Captura de Datos Esenciales |
-
+| [HU004](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/6) | Adjuntar Evidencia |
+| [HU005]()||
+| [HU006]()||
+| [HU007]()||
+| [HU008]()||
+| [HU009]()||
+| [HU010]()||
+| [HU011]()||
