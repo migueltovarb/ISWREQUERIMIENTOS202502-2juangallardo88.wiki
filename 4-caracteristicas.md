@@ -24,3 +24,10 @@
 | [HU018](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/20) | Asignación de Reclamos a Empleados |
 | [HU019](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/21) | Gestión Editar/Eliminar de Reclamos Administración |
 | [HU020](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/22) | Registro Interno de Actividades |
+## 4.3 Notificaciones 
+| HISTORIA DE USUARIO | DESCRIPCION          |
+|---------------------|----------------------|
+| [HU021]() ||
+| [HU022]() ||
+| [HU023]() ||
+| [HU024]() ||
