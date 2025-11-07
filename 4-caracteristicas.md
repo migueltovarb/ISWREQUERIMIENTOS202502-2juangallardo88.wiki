@@ -29,5 +29,5 @@
 |---------------------|----------------------|
 | [HU021](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/23) | Notificación de Estado por Correo |
 | [HU022](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/24) | Notificación Dentro de la Aplicación |
-| [HU023]() ||
+| [HU023](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/25) | Notificación SMS para Urgentes |
 | [HU024]() ||
