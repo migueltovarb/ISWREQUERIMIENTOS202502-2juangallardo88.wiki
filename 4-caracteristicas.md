@@ -9,6 +9,6 @@
 | [HU006](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/8) | Clasificación por zona y/o Ubicación |
 | [HU007](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/9) | Consulta de Estado Público |
 | [HU008](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/10) | RF15: Consulta de Historial Personal |
-| [HU009](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/11) |RF19: Validación de Campos Obligatorios |
-| [HU010]()||
+| [HU009](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/11) | RF19: Validación de Campos Obligatorios |
+| [HU010](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/12) | Mensaje de Confirmación de Registro |
 | [HU011]()||
