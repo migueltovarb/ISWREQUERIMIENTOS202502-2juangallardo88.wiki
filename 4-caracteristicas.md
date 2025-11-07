@@ -27,7 +27,7 @@
 ## 4.3 Notificaciones 
 | HISTORIA DE USUARIO | DESCRIPCION          |
 |---------------------|----------------------|
-| [HU021]() ||
+| [HU021](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/23) | Notificación de Estado por Correo |
 | [HU022]() ||
 | [HU023]() ||
 | [HU024]() ||
