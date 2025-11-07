@@ -12,3 +12,16 @@
 | [HU009](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/11) | RF19: Validación de Campos Obligatorios |
 | [HU010](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/12) | Mensaje de Confirmación de Registro |
 | [HU011](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/13) | Búsqueda por ID o Numero de Pedido |
+## 4.2 Administración 
+| HISTORIA DE USUARIO | DESCRIPCION          |
+|---------------------|----------------------|
+| [HU012]() ||
+| [HU013]() ||
+| [HU013]() ||
+| [HU014]() ||
+| [HU015]() ||
+| [HU016]() ||
+| [HU017]() ||
+| [HU018]() ||
+| [HU019]() ||
+| [HU020]() ||
