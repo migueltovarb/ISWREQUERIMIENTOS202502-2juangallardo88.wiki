@@ -18,7 +18,7 @@
 | [HU012](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/14) | Visualización Completa del Panel Administración |
 | [HU013](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/15) | Filtros en Panel Administrativo |
 | [HU014](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/16) | Cambio de Estado de Reclamos |
-| [HU015]() ||
+| [HU015](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/17) | Registro de Historial de Cambios |
 | [HU016]() ||
 | [HU017]() ||
 | [HU018]() ||
