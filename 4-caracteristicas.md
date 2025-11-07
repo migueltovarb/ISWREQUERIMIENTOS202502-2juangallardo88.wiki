@@ -15,7 +15,7 @@
 ## 4.2 Administración 
 | HISTORIA DE USUARIO | DESCRIPCION          |
 |---------------------|----------------------|
-| [HU012]() ||
+| [HU012](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/14) | Visualización Completa del Panel Administración |
 | [HU013]() ||
 | [HU013]() ||
 | [HU014]() ||
