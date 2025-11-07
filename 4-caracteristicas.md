@@ -7,7 +7,7 @@
 | [HU004](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/6) | Adjuntar Evidencia |
 | [HU005](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/7) | Clasificación por Prioridad |
 | [HU006](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/8) | Clasificación por zona y/o Ubicación |
-| [HU007]()||
+| [HU007](https://github.com/migueltovarb/ISWREQUERIMIENTOS202502-2juangallardo88/issues/9) | Consulta de Estado Público |
 | [HU008]()||
 | [HU009]()||
 | [HU010]()||
