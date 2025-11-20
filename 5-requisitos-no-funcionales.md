@@ -26,7 +26,7 @@
 
 **Objetivo 4: Auditoría y Cumplimiento**
 
-**Descripción del objetivo: **Asegurar la trazabilidad completa del 100% de los cambios críticos realizados en los reclamos.
+**Descripción del objetivo:** Asegurar la trazabilidad completa del 100% de los cambios críticos realizados en los reclamos.
 
 **Tiempo de cumplimiento:** Inmediato a la implementación.
 
