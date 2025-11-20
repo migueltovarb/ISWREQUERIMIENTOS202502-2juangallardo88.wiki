@@ -99,4 +99,18 @@ Fuente/Estímulo: Administrador solicita la generación de un reporte de reclamo
 Respuesta/Medida: El archivo del reporte se genera y está listo para descargar en menos de 5 segundos (RF17).
 
 ## 5.7 RESUMEN DE ATRIBUTOS DE CALIDAD
-Rendimiento:Métrica: Tiempo de Registro ($< 3$ segundos).Prioridad: Alta.Rendimiento:Métrica: Tiempo de Consulta Pública ($< 1$ segundo).Prioridad: Alta.Disponibilidad:Métrica: Uptime del Servicio (99.9%, 24/7).Prioridad: Alta.Integración:Métrica: Tiempo de entrega de Notificación SMS ($< 10$ segundos).Prioridad: Alta (por la prioridad "Urgente" de los reclamos).Seguridad:Métrica: Control de Acceso (Autenticación multi-rol y auditoría de acciones).Prioridad: Alta.
+**Rendimiento:**
+Métrica: Tiempo de Registro ($< 3$ segundos).
+Prioridad: Alta.
+**Rendimiento:**
+Métrica: Tiempo de Consulta Pública ($< 1$ segundo).
+Prioridad: Alta.
+**Disponibilidad:**
+Métrica: Uptime del Servicio (99.9%, 24/7).
+Prioridad: Alta.
+**Integración:**
+Métrica: Tiempo de entrega de Notificación SMS ($< 10$ segundos).
+Prioridad: Alta (por la prioridad "Urgente" de los reclamos).
+**Seguridad:**
+Métrica: Control de Acceso (Autenticación multi-rol y auditoría de acciones).
+Prioridad: Alta.
