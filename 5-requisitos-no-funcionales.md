@@ -7,7 +7,7 @@ Tiempo de cumplimiento: 9 meses después de la implementación inicial.
 
 Mejora esperada al negocio: Reducción del tiempo promedio de respuesta al cliente, disminución de costos administrativos y mejora significativa de la imagen pública de la empresa.
 
-**Objetivo 2: **Mejorar la Satisfacción del Cliente
+**Objetivo 2:** Mejorar la Satisfacción del Cliente
 
 Descripción del objetivo: Aumentar el índice de satisfacción del cliente con el proceso de reclamos en un 20% en el primer año.
 
