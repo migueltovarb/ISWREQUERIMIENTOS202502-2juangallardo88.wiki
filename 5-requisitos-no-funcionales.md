@@ -1,5 +1,5 @@
 ## 5.1 OBJETIVOS DE NEGOCIO
-Objetivo 1: Optimizar la Gestión
+**### Objetivo 1:** Optimizar la Gestión
 
 Descripción del objetivo: Incrementar la eficiencia en la resolución y gestión de reclamos en un 30% mediante la centralización del sistema y la asignación automática de tareas a empleados.
 
