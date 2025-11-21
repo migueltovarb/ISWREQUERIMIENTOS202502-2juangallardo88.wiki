@@ -9,6 +9,7 @@ Programa: Ingeniería de Software – Universidad Cooperativa de Colombia, Campu
 Este repositorio contiene la documentación completa de la Aplicación de Registro y Seguimiento de Reclamos (ARSR), una solución diseñada para administrar de forma eficiente el registro, seguimiento y resolución de solicitudes y reclamos de clientes hacia una empresa de servicios públicos. El software permite la gestión integral de usuarios (Clientes, Administradores y Empleados), el registro de reclamos con clasificación de urgencia, la consulta pública del estado, la asignación de casos, y el envío automatizado de notificaciones. Toda la documentación se encuentra organizada siguiendo las fases formales de la Especificación de Requisitos de Software (SRS).
 
 **Resumen del Sistema**
+
 La Aplicación de Registro y Seguimiento de Reclamos (ARSR) es una solución multiplataforma (Web, Android e iOS) orientada a optimizar la interacción y la transparencia entre los clientes y la empresa de servicios. El sistema permite a los clientes registrar reclamos de forma anónima o autenticada (RF1, RF2), adjuntar evidencia (RF4), y consultar el estado de su caso utilizando un código de seguimiento o número de pedido (RF7, RF21).
 
 Los Administradores y Empleados acceden a un panel centralizado donde pueden filtrar los reclamos por estado, prioridad o zona (RF12), asignar casos a personal específico (RF18), y cambiar el estado del reclamo, generando un registro en el historial de cambios (RF13, RF14).
