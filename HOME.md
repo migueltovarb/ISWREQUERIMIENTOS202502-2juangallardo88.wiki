@@ -1,7 +1,9 @@
 ## El presente proyecto documenta el desarrollo de una Aplicación de Registro y Seguimiento de Reclamos, elaborado en la materia Ingeniería de Requisitos durante el segundo semestre del año 2025.
 
 Autor: Juan Manuel Gallardo Valenzuela
+
 Correo institucional: juan.gallardo@campusucc.edu.co 
+
 Programa: Ingeniería de Software – Universidad Cooperativa de Colombia, Campus Pasto.
 
 Este repositorio contiene la documentación completa de la Aplicación de Registro y Seguimiento de Reclamos (ARSR), una solución diseñada para administrar de forma eficiente el registro, seguimiento y resolución de solicitudes y reclamos de clientes hacia una empresa de servicios públicos. El software permite la gestión integral de usuarios (Clientes, Administradores y Empleados), el registro de reclamos con clasificación de urgencia, la consulta pública del estado, la asignación de casos, y el envío automatizado de notificaciones. Toda la documentación se encuentra organizada siguiendo las fases formales de la Especificación de Requisitos de Software (SRS).
