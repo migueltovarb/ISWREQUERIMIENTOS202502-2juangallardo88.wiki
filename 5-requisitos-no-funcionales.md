@@ -1,19 +1,25 @@
 ## 5.1 OBJETIVOS DE NEGOCIO
 **Objetivo 1: Optimizar la Gestión**
 
-**Descripción del objetivo:** Incrementar la eficiencia en la resolución y gestión de reclamos en un 30% mediante la centralización del sistema y la asignación automática de tareas a empleados.
+**Descripción del objetivo:** 
+Incrementar la eficiencia en la resolución y gestión de reclamos en un 30% mediante la centralización del sistema y la asignación automática de tareas a empleados.
 
-**Tiempo de cumplimiento:** 9 meses después de la implementación inicial.
+**Tiempo de cumplimiento:** 
+9 meses después de la implementación inicial.
 
-**Mejora esperada al negocio:** Reducción del tiempo promedio de respuesta al cliente, disminución de costos administrativos y mejora significativa de la imagen pública de la empresa.
+**Mejora esperada al negocio:** 
+Reducción del tiempo promedio de respuesta al cliente, disminución de costos administrativos y mejora significativa de la imagen pública de la empresa.
 
 **Objetivo 2: Mejorar la Satisfacción del Cliente**
 
-**Descripción del objetivo:** Aumentar el índice de satisfacción del cliente con el proceso de reclamos en un 20% en el primer año.
+**Descripción del objetivo:** 
+Aumentar el índice de satisfacción del cliente con el proceso de reclamos en un 20% en el primer año.
 
-**Tiempo de cumplimiento:** 1 año, con medición anual.
+**Tiempo de cumplimiento:**
+ 1 año, con medición anual.
 
-**Mejora esperada al negocio:** Mayor fidelización de clientes y reducción del número de llamadas a la central de atención, ya que los clientes pueden autogestionar el seguimiento (RF7, RF21).
+**Mejora esperada al negocio:** 
+Mayor fidelización de clientes y reducción del número de llamadas a la central de atención, ya que los clientes pueden autogestionar el seguimiento (RF7, RF21).
 
 ## 5.2 OBJETIVOS DE NEGOCIO
 **Objetivo 3: Reducción de la Carga Operativa**
