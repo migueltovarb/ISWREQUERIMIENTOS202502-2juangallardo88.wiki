@@ -72,7 +72,7 @@ Seguridad (Privacidad de Datos): La integración con el servicio de envío de SM
 Integración: El sistema debe garantizar la entrega confiable de todas las notificaciones por correo electrónico cuando el estado de un reclamo cambie (RF8).
 
 ## 5.6 ESCENARIOS DE CALIDAD
-EC001 - Registro de Reclamo Anónimo
+**EC001 - Registro de Reclamo Anónimo**
 
 Atributo: Rendimiento.
 
@@ -80,7 +80,7 @@ Fuente/Estímulo: Cliente envía un reclamo sin iniciar sesión.
 
 Respuesta/Medida: El sistema registra el reclamo, genera el ID y muestra la confirmación en menos de 3 segundos.
 
-EC002 - Notificación de Cambio de Estado
+**EC002 - Notificación de Cambio de Estado**
 
 Atributo: Integración.
 
@@ -88,7 +88,7 @@ Fuente/Estímulo: Administrador cambia el estado de un reclamo de "En Proceso" a
 
 Respuesta/Medida: El sistema envía la notificación por correo electrónico al cliente en menos de 5 segundos.
 
-EC003 - Consulta de Estado Público
+**EC003 - Consulta de Estado Público**
 
 Atributo: Rendimiento.
 
@@ -96,7 +96,7 @@ Fuente/Estímulo: Cliente no autenticado consulta el estado del reclamo usando e
 
 Respuesta/Medida: El sistema retorna el estado actual del reclamo en menos de 1 segundo.
 
-EC004 - Generación de Reporte por Zona
+**EC004 - Generación de Reporte por Zona**
 
 Atributo: Rendimiento.
 
