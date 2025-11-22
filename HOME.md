@@ -10,8 +10,8 @@ Este repositorio contiene la documentación completa de la Aplicación de Regist
 
 **Resumen del Sistema**
 
-La Aplicación de Registro y Seguimiento de Reclamos (ARSR) es una solución multiplataforma (Web, Android e iOS) orientada a optimizar la interacción y la transparencia entre los clientes y la empresa de servicios. El sistema permite a los clientes registrar reclamos de forma anónima o autenticada (RF1, RF2), adjuntar evidencia (RF4), y consultar el estado de su caso utilizando un código de seguimiento o número de pedido (RF7, RF21).
+La Aplicación de Registro y Seguimiento de Reclamos (ARSR) es una solución multiplataforma (Web, Android e iOS) orientada a optimizar la interacción y la transparencia entre los clientes y la empresa de servicios. El sistema permite a los clientes registrar reclamos de forma anónima o autenticada, adjuntar evidencia, y consultar el estado de su caso utilizando un código de seguimiento o número de pedido.
 
-Los Administradores y Empleados acceden a un panel centralizado donde pueden filtrar los reclamos por estado, prioridad o zona (RF12), asignar casos a personal específico (RF18), y cambiar el estado del reclamo, generando un registro en el historial de cambios (RF13, RF14).
+Los Administradores y Empleados acceden a un panel centralizado donde pueden filtrar los reclamos por estado, prioridad o zona, asignar casos a personal específico, y cambiar el estado del reclamo, generando un registro en el historial de cambios.
 
-El ARSR incorpora un sólido mecanismo de notificación vía correo electrónico para cualquier cambio de estado (RF8), con capacidad adicional de enviar mensajes de texto (SMS) para reclamos marcados como urgentes (RF10). El sistema garantiza la seguridad, la integridad de los datos y la trazabilidad de las operaciones críticas mediante la autenticación de roles y el registro de actividades (RF23).
+El ARSR incorpora un sólido mecanismo de notificación vía correo electrónico para cualquier cambio de estado, con capacidad adicional de enviar mensajes de texto (SMS) para reclamos marcados como urgentes. El sistema garantiza la seguridad, la integridad de los datos y la trazabilidad de las operaciones críticas mediante la autenticación de roles y el registro de actividades.
